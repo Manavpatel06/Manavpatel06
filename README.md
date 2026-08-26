@@ -1,3 +1,5 @@
+<img src="assets/pipeline.svg" alt="NOVA local voice pipeline: mic to wake word to speech-to-text to router to skill to speech, every stage on-device" width="100%">
+
 ## Manav Patel
 
 M.S. Computer Science at **Arizona State University** · Software Developer at **HydraWav3**
@@ -6,9 +8,9 @@ I build LLM agent systems — the orchestration, memory, and evaluation layers t
 
 ### What I'm working on
 
-- **Local-first AI** — an always-on voice assistant that runs entirely on consumer hardware, so none of the data ever leaves the machine
-- **Lightweight real-time capture** — meeting and lecture note-taking with tiered retention and end-to-end encrypted sync, built to be near-invisible in battery and CPU cost
-- **Evaluation methodology for LLM systems** — because "it looked good in the demo" is not a result
+- **[NOVA](https://github.com/Manavpatel06/NOVA)** — the pipeline above. An always-on voice assistant that runs entirely on consumer hardware: wake word, streaming STT, local TTS, and a tiered permission ladder around anything that touches the OS. No data leaves the machine.
+- **[Inkless](https://github.com/Manavpatel06/Inkless)** — meeting and lecture capture where audio never touches disk. A 30-second RAM ring, on-device VAD and transcription, a local model for distilling, and an encrypted vault that expires notes on a tiered schedule.
+- **Evaluation methodology for LLM systems** — because "it looked good in the demo" is not a result.
 
 ### Selected projects
 
@@ -29,6 +31,12 @@ I build LLM agent systems — the orchestration, memory, and evaluation layers t
 - **Frontend** — React · Next.js · Tailwind
 - **Data** — PostgreSQL · Neo4j · MongoDB · SQLite
 - **Infra** — Docker · CUDA · Slurm
+
+### Away from the keyboard
+
+Ranked grinds and long single-player runs, in roughly equal measure. Riot titles and competitive FPS when I want the reflex loop; story-driven RPGs when I'd rather be somewhere else for forty hours.
+
+It shows up in the work, honestly — a lot of what I build is real-time and latency-obsessed, and I've spent more time than is reasonable measuring the gap between "fast" and "feels instant."
 
 ### Reach me
 
