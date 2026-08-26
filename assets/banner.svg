@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="Manav Patel — MS Computer Science at ASU, Software Developer at HydraWav3">
+  <title>MANAV@RETRO</title>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".20"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".45"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .panel { fill: #070d08; stroke: #1c4a2a; stroke-width: 1; }
+    .bar   { fill: #0c1a0e; }
+    .rule  { stroke: #1c4a2a; stroke-width: 1; }
+    .amb   { fill: #ffb454; font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.1px; }
+    .grn   { fill: #37f07d; font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .dim   { fill: #4f9c6b; font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .name  { fill: #37f07d; font: 700 42px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 7px; }
+    .role  { fill: #ffb454; font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.6px; }
+    .cur   { fill: #37f07d; }
+    @keyframes blink { 0%,48% { opacity: 1 } 49%,100% { opacity: 0 } }
+    @keyframes print { 0%,3% { opacity: 0 } 7%,94% { opacity: 1 } 100% { opacity: 0 } }
+    @keyframes flick { 0%,96.4%,100% { opacity: 1 } 96.8% { opacity: .86 } 97.2% { opacity: 1 } 97.6% { opacity: .93 } }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    .crt { animation: flick 9s linear infinite; }
+    .p1 { animation: print 9s linear infinite; }
+    .p2 { animation: print 9s linear infinite .45s; }
+    .p3 { animation: print 9s linear infinite .9s; }
+    @media (prefers-reduced-motion: reduce) {
+      .cur, .crt, .p1, .p2, .p3 { animation: none !important; }
+    }
+  </style>
+  <g class="crt">
+    <rect class="panel" x=".5" y=".5" width="879" height="249" rx="10"/>
+    <rect class="bar" x="1" y="1" width="878" height="30" rx="10"/>
+    <rect class="bar" x="1" y="18" width="878" height="13"/>
+    <line class="rule" x1="1" y1="31" x2="879" y2="31"/>
+    <text class="amb" x="22" y="21">MANAV@RETRO:~</text>
+    <text class="amb" x="858" y="21" text-anchor="end" opacity=".65">TTY1</text>
+
+    <text class="dim p1" x="28" y="62">&gt; booting profile.sh</text>
+    <text class="dim p2" x="28" y="84">&gt; loading identity ............... OK</text>
+    <text class="dim p3" x="28" y="106">&gt; mounting projects .............. OK</text>
+
+    <text class="name" x="28" y="166" filter="url(#glow)">MANAV PATEL</text>
+    <text class="role" x="30" y="196">MS COMPUTER SCIENCE @ ASU  //  SOFTWARE DEV @ HYDRAWAV3</text>
+
+    <text class="grn" x="28" y="228">&gt;</text>
+    <rect class="cur" x="44" y="217" width="9" height="14"/>
+
+    <rect x="1" y="1" width="878" height="248" rx="10" fill="url(#scan)"/>
+    <rect x="1" y="1" width="878" height="248" rx="10" fill="url(#vig)"/>
+  </g>
+</svg>
