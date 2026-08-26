@@ -1,8 +1,8 @@
-<img src="assets/banner.svg" alt="Manav Patel — MS Computer Science @ ASU, Software Developer @ HydraWav3" width="100%">
+<img src="assets/banner.svg?v=2" alt="Manav Patel — MS Computer Science @ ASU, Software Developer @ HydraWav3" width="100%">
 
 I build LLM agent systems — the orchestration, memory, and evaluation layers that decide whether an agent is genuinely useful or just demos well. Most of my work sits where applied ML meets real engineering: pipelines that have to run reliably, on real hardware, with results you can actually defend.
 
-<img src="assets/pipeline.svg" alt="NOVA local voice pipeline: mic, wake word, speech-to-text, router, skill, speech — every stage on-device" width="100%">
+<img src="assets/pipeline.svg?v=2" alt="NOVA local voice pipeline: mic, wake word, speech-to-text, router, skill, speech — every stage on-device" width="100%">
 
 [**NOVA**](https://github.com/Manavpatel06/NOVA) — the pipeline above  ·  [**Inkless**](https://github.com/Manavpatel06/Inkless) — meeting capture where audio never touches disk
 
@@ -17,9 +17,9 @@ I build LLM agent systems — the orchestration, memory, and evaluation layers t
 | **[ShotWeaver](https://github.com/Manavpatel06/ShotWeaver)** | JSON-native, reproducible image generation on Bria's FIBO — you lock composition, the model handles aesthetics. 20 endpoints, Dockerised, tested. |
 | **[CityPoints](https://github.com/Manavpatel06/CityPoints)** | Gamified civic engagement — events, check-ins, points, and leaderboards with role-based access. React + Express + TypeScript. |
 
-<img src="assets/stack.svg" alt="Stack — languages: python, typescript, java. ML and CV: pytorch, scikit-learn, opencv, yolo. Backend: fastapi, langchain, node, express. Frontend: react, next, tailwind. Data: postgres, neo4j, mongo, sqlite. Infra: docker, cuda, slurm." width="100%">
+<img src="assets/stack.svg?v=2" alt="Stack — languages: python, typescript, java. ML and CV: pytorch, scikit-learn, opencv, yolo. Backend: fastapi, langchain, node, express. Frontend: react, next, tailwind. Data: postgres, neo4j, mongo, sqlite. Infra: docker, cuda, slurm." width="100%">
 
-<img src="assets/afk.svg" alt="AFK — ranked grinds and long single-player runs: riot titles, competitive FPS, story-driven RPGs." width="100%">
+<img src="assets/afk.svg?v=2" alt="AFK — ranked grinds and long single-player runs: riot titles, competitive FPS, story-driven RPGs." width="100%">
 
 ### `> contact`
 
