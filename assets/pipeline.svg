@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="880" height="220" role="img" aria-label="NOVA local voice pipeline: microphone to wake word to speech-to-text to router to skill to speech, all on-device">
+  <title>NOVA — local voice pipeline</title>
+  <style>
+    .bg    { fill: #0b1220; stroke: #1c2940; stroke-width: 1; }
+    .card  { fill: #111c2e; stroke: #24344a; stroke-width: 1; }
+    .glow  { fill: none; stroke: #38bdf8; stroke-width: 1.6; opacity: 0; }
+    .wire  { stroke: #24344a; stroke-width: 1.6; }
+    .flow  { stroke: #38bdf8; stroke-width: 1.6; stroke-dasharray: 5 7; opacity: .85; }
+    .h1    { fill: #e2e8f0; font: 600 15px system-ui, -apple-system, Segoe UI, sans-serif; }
+    .sub   { fill: #64748b; font: 11.5px system-ui, -apple-system, Segoe UI, sans-serif; }
+    .lbl   { fill: #e2e8f0; font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .6px; }
+    .meta  { fill: #7b8ba3; font: 10.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .foot  { fill: #34d399; font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    @keyframes dash   { to { stroke-dashoffset: -240; } }
+    @keyframes travel { 0% { transform: translateX(0); opacity: 0; }
+                        4% { opacity: 1; }
+                       88% { opacity: 1; }
+                      100% { transform: translateX(708px); opacity: 0; } }
+    @keyframes lamp   { 0%, 100% { opacity: 0; } 6%, 20% { opacity: 1; } }
+    @keyframes breathe{ 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+
+    .flow  { animation: dash 5.5s linear infinite; }
+    .pulse { animation: travel 5.5s cubic-bezier(.45,.05,.55,.95) infinite; }
+    .g1 { animation: lamp 5.5s linear infinite;            }
+    .g2 { animation: lamp 5.5s linear infinite .72s;       }
+    .g3 { animation: lamp 5.5s linear infinite 1.44s;      }
+    .g4 { animation: lamp 5.5s linear infinite 2.16s;      }
+    .g5 { animation: lamp 5.5s linear infinite 2.88s;      }
+    .g6 { animation: lamp 5.5s linear infinite 3.60s;      }
+    .dot{ animation: breathe 2.6s ease-in-out infinite;    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flow, .pulse, .g1, .g2, .g3, .g4, .g5, .g6, .dot { animation: none; }
+      .glow { opacity: .5; }
+    }
+  </style>
+
+  <rect class="bg" x=".5" y=".5" width="879" height="219" rx="14"/>
+
+  <text class="h1"  x="32" y="38">NOVA — local voice pipeline</text>
+  <text class="sub" x="32" y="58">every stage runs on-device</text>
+
+  <g class="wire">
+    <line x1="140" y1="120" x2="174" y2="120"/>
+    <line x1="282" y1="120" x2="315" y2="120"/>
+    <line x1="423" y1="120" x2="457" y2="120"/>
+    <line x1="565" y1="120" x2="598" y2="120"/>
+    <line x1="706" y1="120" x2="740" y2="120"/>
+  </g>
+  <g class="flow">
+    <line x1="140" y1="120" x2="174" y2="120"/>
+    <line x1="282" y1="120" x2="315" y2="120"/>
+    <line x1="423" y1="120" x2="457" y2="120"/>
+    <line x1="565" y1="120" x2="598" y2="120"/>
+    <line x1="706" y1="120" x2="740" y2="120"/>
+  </g>
+
+  <g class="pulse">
+    <circle cx="86" cy="120" r="4.5" fill="#38bdf8"/>
+    <circle cx="86" cy="120" r="9"   fill="#38bdf8" opacity=".22"/>
+  </g>
+
+  <g>
+    <rect class="card" x="32"  y="92" width="108" height="56" rx="9"/>
+    <rect class="glow g1" x="32"  y="92" width="108" height="56" rx="9"/>
+    <text class="lbl"  x="86"  y="116" text-anchor="middle">MIC</text>
+    <text class="meta" x="86"  y="133" text-anchor="middle">16 kHz ring</text>
+  </g>
+  <g>
+    <rect class="card" x="174" y="92" width="108" height="56" rx="9"/>
+    <rect class="glow g2" x="174" y="92" width="108" height="56" rx="9"/>
+    <text class="lbl"  x="228" y="116" text-anchor="middle">WAKE</text>
+    <text class="meta" x="228" y="133" text-anchor="middle">hey nova</text>
+  </g>
+  <g>
+    <rect class="card" x="315" y="92" width="108" height="56" rx="9"/>
+    <rect class="glow g3" x="315" y="92" width="108" height="56" rx="9"/>
+    <text class="lbl"  x="369" y="116" text-anchor="middle">STT</text>
+    <text class="meta" x="369" y="133" text-anchor="middle">whisper</text>
+  </g>
+  <g>
+    <rect class="card" x="457" y="92" width="108" height="56" rx="9"/>
+    <rect class="glow g4" x="457" y="92" width="108" height="56" rx="9"/>
+    <text class="lbl"  x="511" y="116" text-anchor="middle">ROUTER</text>
+    <text class="meta" x="511" y="133" text-anchor="middle">intent</text>
+  </g>
+  <g>
+    <rect class="card" x="598" y="92" width="108" height="56" rx="9"/>
+    <rect class="glow g5" x="598" y="92" width="108" height="56" rx="9"/>
+    <text class="lbl"  x="652" y="116" text-anchor="middle">SKILL</text>
+    <text class="meta" x="652" y="133" text-anchor="middle">sandboxed</text>
+  </g>
+  <g>
+    <rect class="card" x="740" y="92" width="108" height="56" rx="9"/>
+    <rect class="glow g6" x="740" y="92" width="108" height="56" rx="9"/>
+    <text class="lbl"  x="794" y="116" text-anchor="middle">SPEECH</text>
+    <text class="meta" x="794" y="133" text-anchor="middle">kokoro</text>
+  </g>
+
+  <circle class="dot" cx="36" cy="192" r="3.5" fill="#34d399"/>
+  <text class="foot" x="48" y="196">0 bytes leave the machine</text>
+</svg>
