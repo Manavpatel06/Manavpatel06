@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 232" width="880" height="232" role="img" aria-label="Stack. Languages: python, typescript, java. ML and CV: pytorch, scikit-learn, opencv, yolo. Backend: fastapi, langchain, node, express. Frontend: react, next, tailwind. Data: postgres, neo4j, mongo, sqlite. Infra: docker, cuda, slurm.">
+  <title>cat ~/stack.txt</title>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" opacity=".20"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity=".45"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .panel { fill: #070d08; stroke: #1c4a2a; stroke-width: 1; }
+    .bar   { fill: #0c1a0e; }
+    .rule  { stroke: #1c4a2a; stroke-width: 1; }
+    .amb   { fill: #ffb454; font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.1px; }
+    .grn   { fill: #37f07d; font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .key   { fill: #ffb454; font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .8px; }
+    .val   { fill: #9fe8bb; font: 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .cur   { fill: #37f07d; }
+    @keyframes blink { 0%,48% { opacity: 1 } 49%,100% { opacity: 0 } }
+    @keyframes flick { 0%,96.4%,100% { opacity: 1 } 96.8% { opacity: .86 } 97.2% { opacity: 1 } 97.6% { opacity: .93 } }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    .crt { animation: flick 9s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .cur, .crt { animation: none !important; } }
+  </style>
+  <g class="crt">
+    <rect class="panel" x=".5" y=".5" width="879" height="231" rx="10"/>
+    <rect class="bar" x="1" y="1" width="878" height="30" rx="10"/>
+    <rect class="bar" x="1" y="18" width="878" height="13"/>
+    <line class="rule" x1="1" y1="31" x2="879" y2="31"/>
+    <text class="amb" x="22" y="21">cat ~/stack.txt</text>
+
+    <text class="key" x="28" y="62">LANG</text><text class="val" x="150" y="62">python · typescript · java</text>
+    <text class="key" x="28" y="88">ML / CV</text><text class="val" x="150" y="88">pytorch · scikit-learn · opencv · yolo</text>
+    <text class="key" x="28" y="114">BACKEND</text><text class="val" x="150" y="114">fastapi · langchain · node · express</text>
+    <text class="key" x="28" y="140">FRONTEND</text><text class="val" x="150" y="140">react · next · tailwind</text>
+    <text class="key" x="28" y="166">DATA</text><text class="val" x="150" y="166">postgres · neo4j · mongo · sqlite</text>
+    <text class="key" x="28" y="192">INFRA</text><text class="val" x="150" y="192">docker · cuda · slurm</text>
+
+    <text class="grn" x="28" y="218">&gt;</text>
+    <rect class="cur" x="44" y="207" width="9" height="14"/>
+
+    <rect x="1" y="1" width="878" height="230" rx="10" fill="url(#scan)"/>
+    <rect x="1" y="1" width="878" height="230" rx="10" fill="url(#vig)"/>
+  </g>
+</svg>
