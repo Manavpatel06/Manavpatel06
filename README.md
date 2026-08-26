@@ -1,18 +1,12 @@
-<img src="assets/pipeline.svg" alt="NOVA local voice pipeline: mic to wake word to speech-to-text to router to skill to speech, every stage on-device" width="100%">
-
-## Manav Patel
-
-M.S. Computer Science at **Arizona State University** · Software Developer at **HydraWav3**
+<img src="assets/banner.svg" alt="Manav Patel — MS Computer Science @ ASU, Software Developer @ HydraWav3" width="100%">
 
 I build LLM agent systems — the orchestration, memory, and evaluation layers that decide whether an agent is genuinely useful or just demos well. Most of my work sits where applied ML meets real engineering: pipelines that have to run reliably, on real hardware, with results you can actually defend.
 
-### What I'm working on
+<img src="assets/pipeline.svg" alt="NOVA local voice pipeline: mic, wake word, speech-to-text, router, skill, speech — every stage on-device" width="100%">
 
-- **[NOVA](https://github.com/Manavpatel06/NOVA)** — the pipeline above. An always-on voice assistant that runs entirely on consumer hardware: wake word, streaming STT, local TTS, and a tiered permission ladder around anything that touches the OS. No data leaves the machine.
-- **[Inkless](https://github.com/Manavpatel06/Inkless)** — meeting and lecture capture where audio never touches disk. A 30-second RAM ring, on-device VAD and transcription, a local model for distilling, and an encrypted vault that expires notes on a tiered schedule.
-- **Evaluation methodology for LLM systems** — because "it looked good in the demo" is not a result.
+[**NOVA**](https://github.com/Manavpatel06/NOVA) — the pipeline above  ·  [**Inkless**](https://github.com/Manavpatel06/Inkless) — meeting capture where audio never touches disk
 
-### Selected projects
+### `> ls ~/projects`
 
 | Project | What it is |
 | --- | --- |
@@ -23,21 +17,10 @@ I build LLM agent systems — the orchestration, memory, and evaluation layers t
 | **[ShotWeaver](https://github.com/Manavpatel06/ShotWeaver)** | JSON-native, reproducible image generation on Bria's FIBO — you lock composition, the model handles aesthetics. 20 endpoints, Dockerised, tested. |
 | **[CityPoints](https://github.com/Manavpatel06/CityPoints)** | Gamified civic engagement — events, check-ins, points, and leaderboards with role-based access. React + Express + TypeScript. |
 
-### Tools I reach for
+<img src="assets/stack.svg" alt="Stack — languages: python, typescript, java. ML and CV: pytorch, scikit-learn, opencv, yolo. Backend: fastapi, langchain, node, express. Frontend: react, next, tailwind. Data: postgres, neo4j, mongo, sqlite. Infra: docker, cuda, slurm." width="100%">
 
-- **Languages** — Python · TypeScript · Java
-- **ML / CV** — PyTorch · scikit-learn · OpenCV · YOLO
-- **Backend** — FastAPI · LangChain · Node.js · Express
-- **Frontend** — React · Next.js · Tailwind
-- **Data** — PostgreSQL · Neo4j · MongoDB · SQLite
-- **Infra** — Docker · CUDA · Slurm
+<img src="assets/afk.svg" alt="AFK — ranked grinds and long single-player runs: riot titles, competitive FPS, story-driven RPGs." width="100%">
 
-### Away from the keyboard
+### `> contact`
 
-Ranked grinds and long single-player runs, in roughly equal measure. Riot titles and competitive FPS when I want the reflex loop; story-driven RPGs when I'd rather be somewhere else for forty hours.
-
-It shows up in the work, honestly — a lot of what I build is real-time and latency-obsessed, and I've spent more time than is reasonable measuring the gap between "fast" and "feels instant."
-
-### Reach me
-
-[LinkedIn](https://www.linkedin.com/in/manav-patel-864629229) · [manavpatel0606@gmail.com](mailto:manavpatel0606@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/manav-patel-864629229)  ·  [manavpatel0606@gmail.com](mailto:manavpatel0606@gmail.com)
