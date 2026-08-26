@@ -33,7 +33,3 @@ I build LLM agent systems — the orchestration, memory, and evaluation layers t
 ### Reach me
 
 [LinkedIn](https://www.linkedin.com/in/manav-patel-864629229) · [manavpatel0606@gmail.com](mailto:manavpatel0606@gmail.com)
-
-<br/>
-
-![Manav's GitHub stats](https://github-readme-stats.vercel.app/api?username=Manavpatel06&theme=shadow_green&hide_border=true&include_all_commits=true&show_icons=true)
