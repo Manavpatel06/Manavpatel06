@@ -1,18 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="NOVA local voice pipeline: mic, wake word, speech-to-text, router, skill, speech — every stage on-device">
   <title>run nova --trace</title>
   <defs>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#000" opacity=".20"/>
-    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".20"/></pattern>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#37f07d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#37f07d" stop-opacity=".14"/>
+      <stop offset="100%" stop-color="#37f07d" stop-opacity="0"/>
+    </linearGradient>
     <radialGradient id="vig" cx="50%" cy="50%" r="75%">
-      <stop offset="55%" stop-color="#000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000" stop-opacity=".45"/>
+      <stop offset="52%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".5"/>
     </radialGradient>
   </defs>
   <style>
     .panel { fill: #070d08; stroke: #1c4a2a; stroke-width: 1; }
     .bar   { fill: #0c1a0e; }
     .rule  { stroke: #1c4a2a; stroke-width: 1; }
+    .brk   { fill: none; stroke: #ffb454; stroke-width: 1.6; opacity: .55; }
     .amb   { fill: #ffb454; font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.1px; }
     .card  { fill: #0b170d; stroke: #1c4a2a; stroke-width: 1; }
     .glow  { fill: none; stroke: #37f07d; stroke-width: 1.6; opacity: 0; }
@@ -25,19 +28,21 @@
     @keyframes travel { 0% { transform: translateX(0); opacity: 0 } 4% { opacity: 1 } 88% { opacity: 1 } 100% { transform: translateX(708px); opacity: 0 } }
     @keyframes lamp   { 0%,100% { opacity: 0 } 6%,20% { opacity: 1 } }
     @keyframes blink  { 0%,48% { opacity: 1 } 49%,100% { opacity: 0 } }
-    @keyframes flick  { 0%,96.4%,100% { opacity: 1 } 96.8% { opacity: .86 } 97.2% { opacity: 1 } 97.6% { opacity: .93 } }
+    @keyframes flick  { 0%,96.4%,100% { opacity: 1 } 96.8% { opacity: .84 } 97.2% { opacity: 1 } 97.6% { opacity: .92 } }
+    @keyframes roll   { from { transform: translateY(-44px) } to { transform: translateY(252px) } }
     .crt   { animation: flick 9s linear infinite; }
+    .roll  { animation: roll 5s linear infinite; }
     .flow  { animation: dash 5.5s linear infinite; }
     .pulse { animation: travel 5.5s cubic-bezier(.45,.05,.55,.95) infinite; }
-    .g1 { animation: lamp 5.5s linear infinite; }
-    .g2 { animation: lamp 5.5s linear infinite .72s; }
+    .g1 { animation: lamp 5.5s linear infinite 0.00s; }
+    .g2 { animation: lamp 5.5s linear infinite 0.72s; }
     .g3 { animation: lamp 5.5s linear infinite 1.44s; }
     .g4 { animation: lamp 5.5s linear infinite 2.16s; }
     .g5 { animation: lamp 5.5s linear infinite 2.88s; }
     .g6 { animation: lamp 5.5s linear infinite 3.60s; }
     .cur { fill: #37f07d; animation: blink 1.1s steps(1) infinite; }
     @media (prefers-reduced-motion: reduce) {
-      .crt,.flow,.pulse,.g1,.g2,.g3,.g4,.g5,.g6,.cur { animation: none !important }
+      .crt,.roll,.flow,.pulse,.g1,.g2,.g3,.g4,.g5,.g6,.cur { animation: none !important }
       .glow { opacity: .5 }
     }
   </style>
@@ -47,18 +52,10 @@
     <rect class="bar" x="1" y="18" width="878" height="13"/>
     <line class="rule" x1="1" y1="31" x2="879" y2="31"/>
     <text class="amb" x="22" y="21">run nova --trace</text>
-    <text class="amb" x="858" y="21" text-anchor="end" opacity=".65">ALL STAGES LOCAL</text>
+    <text class="amb" x="826" y="21" text-anchor="end" opacity=".65">ALL STAGES LOCAL</text>
 
-    <g class="wire">
-      <line x1="140" y1="132" x2="174" y2="132"/><line x1="282" y1="132" x2="315" y2="132"/>
-      <line x1="423" y1="132" x2="457" y2="132"/><line x1="565" y1="132" x2="598" y2="132"/>
-      <line x1="706" y1="132" x2="740" y2="132"/>
-    </g>
-    <g class="flow">
-      <line x1="140" y1="132" x2="174" y2="132"/><line x1="282" y1="132" x2="315" y2="132"/>
-      <line x1="423" y1="132" x2="457" y2="132"/><line x1="565" y1="132" x2="598" y2="132"/>
-      <line x1="706" y1="132" x2="740" y2="132"/>
-    </g>
+    <g class="wire"><line x1="140" y1="132" x2="174" y2="132"/><line x1="282" y1="132" x2="315" y2="132"/><line x1="423" y1="132" x2="457" y2="132"/><line x1="565" y1="132" x2="598" y2="132"/><line x1="706" y1="132" x2="740" y2="132"/></g>
+    <g class="flow"><line x1="140" y1="132" x2="174" y2="132"/><line x1="282" y1="132" x2="315" y2="132"/><line x1="423" y1="132" x2="457" y2="132"/><line x1="565" y1="132" x2="598" y2="132"/><line x1="706" y1="132" x2="740" y2="132"/></g>
     <g class="pulse">
       <circle cx="86" cy="132" r="4.5" fill="#37f07d"/>
       <circle cx="86" cy="132" r="9" fill="#37f07d" opacity=".22"/>
@@ -74,8 +71,13 @@
     <text class="amb" x="32" y="76" opacity=".8">NOVA — always-on voice assistant, every stage on-device</text>
     <text class="foot" x="32" y="200">&gt; 0 bytes leave the machine</text>
     <text class="foot" x="32" y="226" opacity=".55">&gt; inkless — meeting capture, audio never touches disk</text>
-    <rect class="cur" x="820" y="215" width="9" height="14"/>
+    <rect class="cur" x="800" y="215" width="9" height="14"/>
 
+    <g class="brk">
+      <path d="M10 26 V10 H26"/><path d="M854 26 V10 H838"/>
+      <path d="M10 224 V240 H26"/><path d="M854 224 V240 H838"/>
+    </g>
+    <rect class="roll" x="1" y="0" width="878" height="44" fill="url(#sweep)"/>
     <rect x="1" y="1" width="878" height="248" rx="10" fill="url(#scan)"/>
     <rect x="1" y="1" width="878" height="248" rx="10" fill="url(#vig)"/>
   </g>
